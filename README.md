@@ -1,8 +1,8 @@
 <div align="center">
 
-# ✨ Inceptor AI
+# 📱 Inceptor AI
 
-### 🤖 See & drive any Android emulator or phone over ADB — for humans *and* AI agents
+> See & drive any Android emulator or phone over ADB — for humans *and* AI agents
 
 Inspect the UI tree, grab durable selectors, build no-code automation flows on an n8n-style canvas, browse every app & activity, and manage whole emulator instances across brands — from a clean web UI **and** from a built-in MCP server.
 
@@ -16,7 +16,7 @@ Inspect the UI tree, grab durable selectors, build no-code automation flows on a
 
 ---
 
-## 📖 About
+## 🎯 About
 
 **Inceptor AI** is a single-file Python server (+ a vanilla HTML/CSS/JS front-end, no build step) that turns any Android emulator or USB/Wi-Fi phone into something you can **see, understand, and automate** — by hand or by an AI agent.
 
@@ -70,7 +70,7 @@ Inspect the UI tree, grab durable selectors, build no-code automation flows on a
 
 ---
 
-## ⭐ Features
+## ✨ Features
 
 - 🔍 **UI inspector** — screenshot + live MJPEG stream (~5 fps), accessibility tree with element-kind badges, click an element for a graded selector (resource-id / text / desc / XPath), live XPath tester.
 - ⏺️ **Recorder** — record coordinate-free flows; export to uiautomator2 Python, MCP calls, or XPath.
@@ -89,7 +89,7 @@ Inspect the UI tree, grab durable selectors, build no-code automation flows on a
 
 ---
 
-## 🧰 Requirements
+## 📋 Requirements
 
 - 🐍 Python 3.10+
 - 📱 `adb` on `PATH` (Android platform-tools)
@@ -128,7 +128,7 @@ Or add it to your MCP client config:
 
 Typical loop: `devices()` → (if >1 online) `use_device(serial)` → `ui_tree()` → act with a selector (`tap(resource_id=...)`) → `wait_for(...)` the next screen → repeat.
 
-### 🧩 Skill (Claude Code / Claude Desktop)
+### Skill (Claude Code / Claude Desktop)
 
 A ready skill lives in [`skill/SKILL.md`](skill/SKILL.md):
 
@@ -160,7 +160,7 @@ emulator_config(brand="ld9", index="0", width=540, height=960, dpi=240, imei="au
 
 Device settings usually need the instance **stopped**; restart it after applying. `imei` / `androidid` / `mac` accept `"auto"` (LD/MEmu) to randomize — handy for multi-account fingerprint isolation.
 
-## ⚠️ Notes
+## 📝 Notes
 
 - Emulators ship their own `adb` that can clash with platform-tools — stick to one `adb`.
 - Port clashes: BlueStacks binds `127.0.0.1:5555`; LDPlayer 9 binds `0.0.0.0:5555` (reachable via any non-loopback local IP — scan handles this). LDPlayer's `0.0.0.0` bind exposes ADB to the LAN with no auth — trusted networks only.
